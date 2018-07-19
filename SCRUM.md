@@ -2,7 +2,7 @@
 > [Metodyki zwinne](https://pl.wikipedia.org/wiki/Programowanie_zwinne)
 > Zgodne z [manifestem Agile](https://pl.wikipedia.org/wiki/Manifest_Agile)
 
-> Często stosowany jest jak finalny produkt definiowany jest w trakcie prac. Czyli generalnie jak klient sam jeszcze nie wie co chce
+> Często stosowany jest jak finalny produkt definiowany jest w trakcie prac. Czyli generalnie jak klient sam jeszcze nie wie czego chce
 
 ### Opis
 > * Rozwój projektu podzielony jest na trwające maksymalnie miesiąć iteracje, zwane **sprintami**
