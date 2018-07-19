@@ -5,7 +5,7 @@
 > Często stosowany jest jak finalny produkt definiowany jest w trakcie prac. Czyli generalnie jak klient sam jeszcze nie wie czego chce
 
 ### Opis
-> * Rozwój projektu podzielony jest na trwające maksymalnie miesiąć iteracje, zwane **sprintami**
+> * Rozwój projektu podzielony jest na trwające maksymalnie miesiąc iteracje, zwane **sprintami**
 > * Działająca wersja produktu po każdym sprincie
 > * Zaleca się stosowanie sprintów o rówych długościach
 
