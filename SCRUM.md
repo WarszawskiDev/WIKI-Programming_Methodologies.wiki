@@ -6,7 +6,7 @@
 
 ### Opis
 > * Rozwój projektu podzielony jest na trwające maksymalnie miesiąc iteracje, zwane **sprintami**
-> * Działająca wersja produktu po każdym sprincie
+> * Działająca i stablina wersja produktu po każdym sprincie
 > * Zaleca się stosowanie sprintów o rówych długościach
 
 ### Jak to działa step by step
