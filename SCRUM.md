@@ -7,7 +7,7 @@
 ### Opis
 > * Rozwój projektu podzielony jest na trwające maksymalnie miesiąc iteracje, zwane **sprintami**
 > * Działająca i stablina wersja produktu po każdym sprincie
-> * Zaleca się stosowanie sprintów o rówych długościach
+> * Zaleca się stosowanie sprintów o równych długościach
 
 ### Jak to działa step by step
 > * **1.** Na początku pracy nad produktem zbierana jest lista wymagań. Są one przechowywane jako lista **User Stories**. Każde User Stories opisuje jedną cechę systemu
