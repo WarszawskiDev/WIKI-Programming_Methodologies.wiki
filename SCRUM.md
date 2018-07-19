@@ -4,7 +4,7 @@
 
 > Często stosowany jest jak finalny produkt definiowany jest w trakcie prac. Czyli generalnie jak klient sam jeszcze nie wie czego chce
 
-> Scrum to implementacja Agile. Jest to szczególny przypadek Agile
+> **SCRUM** to implementacja **Agile**. Jest to szczególny przypadek **Agile**
  
 ### Opis
 > * Rozwój projektu podzielony jest na trwające maksymalnie miesiąc iteracje, zwane **sprintami**
